@@ -1,0 +1,13 @@
+<component name="libraryTable">
+  <library name="app">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/release/macos/SchoolJournal.app/Contents/app/opczip-1.2.0.jar!/" />
+      <root url="jar://$PROJECT_DIR$/release/macos/SchoolJournal.app/Contents/app/postgresql-42.7.15.jar!/" />
+      <root url="jar://$PROJECT_DIR$/release/macos/SchoolJournal.app/Contents/app/gson-2.13.2.jar!/" />
+      <root url="jar://$PROJECT_DIR$/release/macos/SchoolJournal.app/Contents/app/journal.jar!/" />
+      <root url="jar://$PROJECT_DIR$/release/macos/SchoolJournal.app/Contents/app/fastexcel-0.20.3.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

@@ -1,0 +1,12 @@
+<component name="libraryTable">
+  <library name="lib2">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/lib/gson-2.13.2.jar!/" />
+      <root url="jar://$PROJECT_DIR$/lib/postgresql-42.7.15.jar!/" />
+      <root url="jar://$PROJECT_DIR$/lib/fastexcel-0.20.3.jar!/" />
+      <root url="jar://$PROJECT_DIR$/lib/opczip-1.2.0.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

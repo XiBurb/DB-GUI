@@ -1,0 +1,390 @@
+{
+  "uspevaemost": {
+    "title": "Журнал уроков",
+    "group": "Таблицы",
+    "fields": [
+      {
+        "key": "data",
+        "title": "Дата",
+        "type": "date",
+        "default": "today"
+      },
+      {
+        "key": "id_klass",
+        "title": "Класс",
+        "type": "ref",
+        "ref": "klass"
+      },
+      {
+        "key": "id_shkolnik",
+        "title": "Ученик",
+        "type": "ref",
+        "ref": "shkolnik"
+      },
+      {
+        "key": "id_predmet",
+        "title": "Предмет",
+        "type": "ref",
+        "ref": "predmet"
+      },
+      {
+        "key": "tema_uroka",
+        "title": "Тема урока",
+        "type": "text",
+        "max": 50
+      },
+      {
+        "key": "nomer_uroka",
+        "title": "№ урока",
+        "type": "integer",
+        "min": 1,
+        "default": 1
+      },
+      {
+        "key": "prisutstvie",
+        "title": "Присутствие",
+        "type": "choice",
+        "values": [
+          "да",
+          "нет"
+        ],
+        "default": "да"
+      },
+      {
+        "key": "ocenka",
+        "title": "Оценка",
+        "type": "choice",
+        "values": [
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "optional": true
+      }
+    ]
+  },
+  "itogovye_ocenki": {
+    "title": "Итоговые оценки",
+    "group": "Таблицы",
+    "fields": [
+      {
+        "key": "uchebny_god",
+        "title": "Учебный год",
+        "type": "integer",
+        "min": 2000,
+        "max": 2100,
+        "default": "year"
+      },
+      {
+        "key": "id_klass",
+        "title": "Класс",
+        "type": "ref",
+        "ref": "klass"
+      },
+      {
+        "key": "id_shkolnik",
+        "title": "Ученик",
+        "type": "ref",
+        "ref": "shkolnik"
+      },
+      {
+        "key": "id_predmet",
+        "title": "Предмет",
+        "type": "ref",
+        "ref": "predmet"
+      },
+      {
+        "key": "godovaya",
+        "title": "Годовая",
+        "type": "integer",
+        "min": 2,
+        "max": 5,
+        "default": 4
+      },
+      {
+        "key": "ekzamen",
+        "title": "Экзамен",
+        "type": "integer",
+        "min": 2,
+        "max": 5,
+        "optional": true
+      },
+      {
+        "key": "itogovaya",
+        "title": "Итоговая",
+        "type": "integer",
+        "computed": true
+      }
+    ]
+  },
+  "shkolnik": {
+    "title": "Ученики",
+    "group": "Таблицы",
+    "fields": [
+      {
+        "key": "familiya",
+        "title": "Фамилия",
+        "type": "text",
+        "max": 50
+      },
+      {
+        "key": "imya",
+        "title": "Имя",
+        "type": "text",
+        "max": 50
+      },
+      {
+        "key": "otchestvo",
+        "title": "Отчество",
+        "type": "text",
+        "max": 50,
+        "optional": true
+      },
+      {
+        "key": "id_klass",
+        "title": "Класс",
+        "type": "ref",
+        "ref": "klass"
+      },
+      {
+        "key": "data_rozhdeniya",
+        "title": "Дата рождения",
+        "type": "date"
+      },
+      {
+        "key": "god_postupleniya",
+        "title": "Дата поступления",
+        "type": "date"
+      },
+      {
+        "key": "povtornoe_obuchenie",
+        "title": "Повторное обучение",
+        "type": "choice",
+        "values": [
+          "да",
+          "нет"
+        ],
+        "default": "нет"
+      },
+      {
+        "key": "id_gorod",
+        "title": "Город",
+        "type": "ref",
+        "ref": "gorod"
+      },
+      {
+        "key": "id_ulitsa",
+        "title": "Улица",
+        "type": "ref",
+        "ref": "ulitsa"
+      },
+      {
+        "key": "dom",
+        "title": "Дом",
+        "type": "text",
+        "max": 20
+      }
+    ]
+  },
+  "roditel": {
+    "title": "Родители",
+    "group": "Таблицы",
+    "fields": [
+      {
+        "key": "familiya",
+        "title": "Фамилия",
+        "type": "text",
+        "max": 50
+      },
+      {
+        "key": "imya",
+        "title": "Имя",
+        "type": "text",
+        "max": 50
+      },
+      {
+        "key": "otchestvo",
+        "title": "Отчество",
+        "type": "text",
+        "max": 50,
+        "optional": true
+      },
+      {
+        "key": "id_gorod",
+        "title": "Город",
+        "type": "ref",
+        "ref": "gorod"
+      },
+      {
+        "key": "id_ulitsa",
+        "title": "Улица",
+        "type": "ref",
+        "ref": "ulitsa"
+      },
+      {
+        "key": "dom",
+        "title": "Дом",
+        "type": "text",
+        "max": 8
+      }
+    ]
+  },
+  "uchitel": {
+    "title": "Учителя",
+    "group": "Таблицы",
+    "fields": [
+      {
+        "key": "familiya",
+        "title": "Фамилия",
+        "type": "text",
+        "max": 50
+      },
+      {
+        "key": "imya",
+        "title": "Имя",
+        "type": "text",
+        "max": 50
+      },
+      {
+        "key": "otchestvo",
+        "title": "Отчество",
+        "type": "text",
+        "max": 50,
+        "optional": true
+      }
+    ]
+  },
+  "istoriya_obucheniya": {
+    "title": "История обучения",
+    "group": "Таблицы",
+    "fields": [
+      {
+        "key": "id_shkolnik",
+        "title": "Ученик",
+        "type": "ref",
+        "ref": "shkolnik"
+      },
+      {
+        "key": "id_klass",
+        "title": "Класс",
+        "type": "ref",
+        "ref": "klass"
+      },
+      {
+        "key": "uchebny_god",
+        "title": "Учебный год",
+        "type": "integer",
+        "min": 2000,
+        "max": 2100,
+        "default": "year"
+      }
+    ]
+  },
+  "prepodavanie": {
+    "title": "Преподавание",
+    "group": "Таблицы",
+    "fields": [
+      {
+        "key": "id_uchitel",
+        "title": "Учитель",
+        "type": "ref",
+        "ref": "uchitel"
+      },
+      {
+        "key": "id_predmet",
+        "title": "Предмет",
+        "type": "ref",
+        "ref": "predmet"
+      }
+    ]
+  },
+  "rodstvennaya_svyaz": {
+    "title": "Родственные связи",
+    "group": "Таблицы",
+    "fields": [
+      {
+        "key": "id_shkolnik",
+        "title": "Ученик",
+        "type": "ref",
+        "ref": "shkolnik"
+      },
+      {
+        "key": "id_roditel",
+        "title": "Родитель",
+        "type": "ref",
+        "ref": "roditel"
+      },
+      {
+        "key": "nazvanie",
+        "title": "Степень родства",
+        "type": "text",
+        "max": 10
+      }
+    ]
+  },
+  "gorod": {
+    "title": "Города",
+    "group": "Справочники",
+    "fields": [
+      {
+        "key": "nazvanie",
+        "title": "Название",
+        "type": "text",
+        "max": 25
+      }
+    ]
+  },
+  "ulitsa": {
+    "title": "Улицы",
+    "group": "Справочники",
+    "fields": [
+      {
+        "key": "nazvanie",
+        "title": "Название",
+        "type": "text",
+        "max": 25
+      }
+    ]
+  },
+  "predmet": {
+    "title": "Предметы",
+    "group": "Справочники",
+    "fields": [
+      {
+        "key": "nazvanie",
+        "title": "Название",
+        "type": "text",
+        "max": 50
+      },
+      {
+        "key": "ekzamen",
+        "title": "Предусмотрен экзамен",
+        "type": "choice",
+        "values": [
+          "да",
+          "нет"
+        ],
+        "default": "нет"
+      }
+    ]
+  },
+  "klass": {
+    "title": "Классы",
+    "group": "Справочники",
+    "fields": [
+      {
+        "key": "nomer_klassa",
+        "title": "Класс",
+        "type": "text",
+        "max": 3
+      },
+      {
+        "key": "id_klassnogo_rukovoditelya",
+        "title": "Классный руководитель",
+        "type": "ref",
+        "ref": "uchitel"
+      }
+    ]
+  }
+}

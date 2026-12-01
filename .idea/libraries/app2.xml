@@ -1,0 +1,13 @@
+<component name="libraryTable">
+  <library name="app2">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/release/windows/SchoolJournal/app/gson-2.13.2.jar!/" />
+      <root url="jar://$PROJECT_DIR$/release/windows/SchoolJournal/app/postgresql-42.7.15.jar!/" />
+      <root url="jar://$PROJECT_DIR$/release/windows/SchoolJournal/app/opczip-1.2.0.jar!/" />
+      <root url="jar://$PROJECT_DIR$/release/windows/SchoolJournal/app/journal.jar!/" />
+      <root url="jar://$PROJECT_DIR$/release/windows/SchoolJournal/app/fastexcel-0.20.3.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

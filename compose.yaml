@@ -1,0 +1,25 @@
+name: school-journal-java
+services:
+  postgres:
+    image: postgres:17
+    environment:
+      POSTGRES_DB: school_journal
+      POSTGRES_USER: journal_setup
+      POSTGRES_PASSWORD_FILE: /run/secrets/db_admin
+      POSTGRES_INITDB_ARGS: --auth-host=scram-sha-256
+    secrets: [db_admin]
+    ports: ["127.0.0.1:${JOURNAL_PG_PORT:-55433}:5432"]
+    volumes:
+      - journal_data:/var/lib/postgresql/data
+      - ./db:/journal-db:ro
+      - ./tools/demo-init.sh:/docker-entrypoint-initdb.d/10-journal.sh:ro
+    healthcheck:
+      test: ["CMD-SHELL","test -f /var/lib/postgresql/data/journal-demo-ready && pg_isready -h 127.0.0.1 -U journal_setup -d school_journal"]
+      interval: 3s
+      timeout: 3s
+      retries: 30
+secrets:
+  db_admin:
+    file: ${JOURNAL_BOOTSTRAP_FILE:-.local/db-admin.txt}
+volumes:
+  journal_data:

@@ -1,0 +1,17 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Журнал — запустить настольное приложение",
+      "type": "process", "command": "bash", "args": ["${workspaceFolder}/Start-Mac.command"],
+      "windows": { "command": "powershell.exe", "args": ["-NoProfile", "-ExecutionPolicy", "Bypass", "-File", "${workspaceFolder}/Start-Windows.ps1"] },
+      "problemMatcher": []
+    },
+    {
+      "label": "Журнал — собрать Java и модули",
+      "type": "process", "command": "python3", "args": ["${workspaceFolder}/tools/build.py"],
+      "windows": {"command": "python"},
+      "group": {"kind": "build", "isDefault": true}, "problemMatcher": []
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+<component name="libraryTable">
+  <library name="lib3">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/release/macos/SchoolJournal.app/Contents/runtime/Contents/Home/lib/jrt-fs.jar!/" />
+      <root url="jar://$PROJECT_DIR$/release/macos/SchoolJournal.app/Contents/runtime/Contents/Home/lib/javafx-swt.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

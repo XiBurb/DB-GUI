@@ -1,0 +1,84 @@
+.root {
+    -fx-font-family: "Inter";
+    -fx-font-size: 14px;
+    -journal-paper: #f5f4ed; -journal-panel: #fffef9; -journal-ink: #18362f;
+    -journal-muted: #536a60; -journal-line: #d9dfd3; -journal-pine: #1c6758;
+    -fx-background-color: -journal-paper; -fx-base: -journal-panel;
+    -fx-accent: -journal-pine; -fx-focus-color: #679e89; -fx-faint-focus-color: transparent;
+}
+.root.dark {-journal-paper:#192a27; -journal-panel:#253832; -journal-ink:#e5eee6; -journal-muted:#b2c9bf; -journal-line:#42594f; -journal-pine:#397b6b;}
+.root.large {-fx-font-size:17px;}
+.label, .check-box {-fx-text-fill: -journal-ink;}
+.cover,.sidebar {-fx-background-color:#16483e;}
+.cover {-fx-padding:55;}
+.cover-title,.page-title,.section-title,.brand,.card-title {-fx-font-family:"PT Serif";}
+.cover-title {-fx-text-fill:#fff8df;-fx-font-size:56px;-fx-line-spacing:-4;}
+.cover-subtitle,.profile {-fx-text-fill:#dfecdb;}
+.brand {-fx-text-fill:#f7f1d9;-fx-font-size:24px;-fx-padding:3 0 22 0;}
+.sidebar {-fx-padding:29 17 23 17;}
+.nav {-fx-background-color:transparent;-fx-text-fill:#e3eadf;-fx-padding:10 13;-fx-background-radius:7;-fx-border-width:0;-fx-cursor:hand;}
+.nav:selected,.nav:hover {-fx-background-color:#306255;-fx-text-fill:white;}
+.login-name {-fx-text-fill:#c3d6c9;-fx-font-size:11px;}
+.login-right,.workspace,.scroll-pane,.scroll-pane > .viewport {-fx-background-color:-journal-paper;}
+.workspace {-fx-padding:26 29 18 29;}
+.page-title {-fx-font-size:36px;-fx-text-fill:-journal-ink;}
+.section-title {-fx-font-size:23px;-fx-text-fill:-journal-ink;}
+.panel,.card {-fx-background-color:-journal-panel;-fx-border-color:-journal-line;-fx-border-width:1;-fx-background-radius:10;-fx-border-radius:10;-fx-padding:18;}
+.card {-fx-alignment:center-left;-fx-min-height:85;-fx-cursor:hand;}
+.card:hover {-fx-border-color:#6b9a86;}
+.card-title {-fx-font-size:20px;-fx-text-fill:-journal-ink;}
+.muted,.field-label,.status {-fx-text-fill:-journal-muted;}
+.status,.error {-fx-min-height:19px;}
+.error {-fx-text-fill:#ac4f3a;}
+.text-field,.password-field,.text-area,.combo-box-base,.date-picker,.spinner {-fx-background-color:-journal-panel;-fx-border-color:-journal-line;-fx-border-radius:5;-fx-background-radius:5;-fx-text-fill:-journal-ink;-fx-padding:5 7;}
+.text-area .content {-fx-background-color:-journal-panel;}
+.primary,.secondary,.danger {-fx-cursor:hand;-fx-background-radius:5;-fx-border-radius:5;-fx-padding:8 16;}
+.primary {-fx-background-color:-journal-pine;-fx-text-fill:white;}
+.secondary,.danger {-fx-background-color:-journal-panel;-fx-text-fill:-journal-ink;-fx-border-color:-journal-line;}
+.danger {-fx-text-fill:#a24532;}
+/* На защите измените цвет здесь. Клавиша F5 обновляет открытые окна. */
+.save-grade {-fx-background-color:#216c58;}
+.button:hover {-fx-opacity:0.89;}
+.table-view {-fx-background-color:-journal-panel;-fx-border-color:-journal-line;-fx-border-radius:7;-fx-padding:2;}
+.table-view .column-header,.table-view .column-header-background,.table-view .filler {-fx-background-color:derive(-journal-line,14%);}
+.table-view .column-header .label {-fx-padding:8 6;-fx-alignment:CENTER_LEFT;-fx-text-fill:-journal-ink;}
+.table-row-cell {-fx-background-color:-journal-panel;-fx-cell-size:35px;}
+.table-row-cell:odd {-fx-background-color:derive(-journal-paper,3%);}
+.table-row-cell:selected {-fx-background-color:#377969;}
+.table-cell {-fx-text-fill:-journal-ink;-fx-padding:6;-fx-border-color:transparent transparent -journal-line transparent;}
+.table-row-cell:selected .table-cell {-fx-text-fill:white;}
+.compact .table-row-cell {-fx-cell-size:28px;}
+.chart {-fx-padding:3;}
+.chart-content {-fx-padding:3;}
+.chart-plot-background {-fx-background-color:-journal-panel;}
+.chart-vertical-grid-lines,.chart-horizontal-grid-lines {-fx-stroke:-journal-line;}
+.axis {-fx-tick-label-fill:-journal-muted;}
+.chart-bar {-fx-bar-fill:#4c8b73;}
+.chart-series-line {-fx-stroke:#237464;-fx-stroke-width:2.5px;}
+.chart-line-symbol {-fx-background-color:#237464, -journal-panel;}
+
+/* Отчётный экран повторяет панель фильтров, три показателя и сетку графиков первой версии. */
+.analytics-page { -fx-padding:1 2 5 0; }
+.analytics-filters { -fx-padding:12 15 14 15; }
+.analytics-filters .date-picker { -fx-padding:0; }
+.analytics-filters .date-picker, .analytics-filters .combo-box, .analytics-filters .button { -fx-min-height:2.6em; -fx-pref-height:2.6em; }
+.analytics-filters .date-picker .text-field { -fx-border-width:0; -fx-background-color:transparent; }
+.metric-card { -fx-padding:10 16; }
+.metric-caption { -fx-font-size:0.88em; -fx-text-fill:-journal-muted; }
+.metric-value { -fx-font-family:"PT Serif"; -fx-font-size:2em; -fx-text-fill:#206c5d; }
+.dark .metric-value { -fx-text-fill:#9cd7b9; }
+.plot-card { -fx-padding:10 14 9 14; }
+.plot-title { -fx-font-weight:bold; -fx-text-fill:-journal-ink; }
+.plot-download { -fx-padding:4 9; -fx-font-size:0.85em; }
+.plot-card .chart { -fx-padding:0; }
+.plot-card .chart-content { -fx-padding:3 0 0 0; }
+.plot-card .axis { -fx-tick-label-font-size:11px; -fx-border-width:0; }
+.plot-card .chart-horizontal-grid-lines,.plot-card .chart-vertical-grid-lines { -fx-stroke:-journal-line; -fx-stroke-dash-array:1 0; }
+.plot-card .chart-bar { -fx-bar-fill:#5e9d87; -fx-background-insets:0; -fx-background-radius:3 3 0 0; }
+.grade-distribution .data0.chart-bar { -fx-bar-fill:#ad6357; }
+.grade-distribution .data1.chart-bar { -fx-bar-fill:#dbad55; }
+.grade-distribution .data2.chart-bar { -fx-bar-fill:#57a296; }
+.grade-distribution .data3.chart-bar { -fx-bar-fill:#236b61; }
+.plot-card .chart-line-symbol { -fx-background-color:#28786b; -fx-background-insets:0; -fx-padding:3px; }
+.dark .plot-card .chart-series-line { -fx-stroke:#87c8ab; }
+.dark .plot-card .chart-line-symbol { -fx-background-color:#87c8ab; }
